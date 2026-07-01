@@ -1,0 +1,12 @@
+{
+  "name": "current-time-service",
+  "version": "1.0.0",
+  "description": "Отвечает на любой метод / текущим временем в UTC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
